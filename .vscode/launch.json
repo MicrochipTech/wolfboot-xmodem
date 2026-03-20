@@ -1,19 +1,20 @@
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "Launch wolfBootBL: default",
-            "type": "mplab-core-da",
-            "request": "launch",
-            "project": "wolfBootBL",
-            "configuration": "default",
-            "stopOnEntry": true,
-            "preLaunchTask": "wolfBootBL: default - Full Build",
-            "program": "/home/woody/VSCodeProjects/wolfBootBL/out/wolfBootBL/default.elf",
-            "tool": "Curiosity/Starter Kits (PKOB4)",
-        }
-    ]
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // Note: Properties here can override MPLAB project settings
+      "name": "Launch wolfBootBL: default",
+      "type": "mplab-core-da",
+      "request": "launch",
+      "project": "wolfBootBL",
+      "configuration": "default",
+      "stopOnEntry": true,
+      "preLaunchTask": "wolfBootBL: default - Build",
+      "program": "${workspaceFolder}/out/wolfBootBL/default.elf",
+      "tool": "Curiosity/Starter Kits (PKOB4)"
+    }
+  ]
 }
